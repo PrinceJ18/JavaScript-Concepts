@@ -77,18 +77,35 @@
 ///// ARRAY 
 
 
-// Creating an array with different types of values
-let Arr = ["Name", 7, 9.5];
+// // Creating an array with different types of values
+// let Arr = ["Name", 7, 9.5];
 
-// Creating an empty array
-let EmptyArr = [];
+// // Creating an empty array
+// let EmptyArr = [];
 
-// length is a property, not a function
-let l = EmptyArr.length;
-console.log(l); // Output: 0
+// // length is a property, not a function
+// let l = EmptyArr.length;
+// console.log(l); // Output: 0
 
-// Accessing the first element of the array
-console.log(Arr[0]); // Output: Name
+// // Accessing the first element of the array
+// console.log(Arr[0]); // Output: Name
 
-// Accessing the first character of the first element
-console.log(Arr[0][0]); // Output: N
+// // Accessing the first character of the first element
+// console.log(Arr[0][0]); // Output: N
+
+
+//// ARRAY METHODS
+
+Arr = [1, 2, 3, 4, 5]
+
+Arr.push("6");                             // add to end
+console.log(Arr); // [1, 2, 3, 4, 5, "6"]
+
+Arr.pop();                                       // delete from end & returns it
+console.log(Arr); // [1, 2, 3, 4, 5]
+
+Arr.unshift("0")                           // add to start
+console.log(Arr); // ["0", 1, 2, 3, 4, 5]
+
+Arr.shift();                                     // delete from start & returns it
+console.log(Arr); // [1, 2, 3, 4, 5]
