@@ -62,3 +62,14 @@
 // let str = "Mango";
 
 // console.log(str.repeat(3))      // "MangoMangoMango"
+
+
+//// Example of Array
+
+// No Array Used
+Student1 = "Krishna";
+Student2 = "Rohit";
+Student3 = "Pihu";
+
+Students = ["Krishna", "Rohit", "Pihu"]
+console.log(Students)
