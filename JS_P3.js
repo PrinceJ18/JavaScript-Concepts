@@ -64,12 +64,31 @@
 // console.log(str.repeat(3))      // "MangoMangoMango"
 
 
-//// Example of Array
+// //// Example of Array
 
-// No Array Used
-Student1 = "Krishna";
-Student2 = "Rohit";
-Student3 = "Pihu";
+// // No Array Used
+// Student1 = "Krishna";
+// Student2 = "Rohit";
+// Student3 = "Pihu";
 
-Students = ["Krishna", "Rohit", "Pihu"]
-console.log(Students)
+// Students = ["Krishna", "Rohit", "Pihu"]
+// console.log(Students)
+
+///// ARRAY 
+
+
+// Creating an array with different types of values
+let Arr = ["Name", 7, 9.5];
+
+// Creating an empty array
+let EmptyArr = [];
+
+// length is a property, not a function
+let l = EmptyArr.length;
+console.log(l); // Output: 0
+
+// Accessing the first element of the array
+console.log(Arr[0]); // Output: Name
+
+// Accessing the first character of the first element
+console.log(Arr[0][0]); // Output: N
