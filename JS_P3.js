@@ -156,10 +156,11 @@
 
 ///////////// Example of splice() //////////////////
 
-let colors = ["red", "yellow", "blue", "orange", "pink", "white"];
+// let colors = ["red", "yellow", "blue", "orange", "pink", "white"];
 
-colors.splice(4);                                  // ['pink', 'white']
-                                                     // colors becomes ['red', 'yellow', 'blue', 'orange']
-colors.splice(0, 1);                                // ['red' ]
-                                                     // colors becomes['yellow', 'blue', 'orange' ]
-colors.splice(0, 1, "black", "grey");               // ['yellow']
+// console.log(colors.splice(4));                                  // ['pink', 'white']
+//                                                                 // colors becomes ['red', 'yellow', 'blue', 'orange']
+// console.log(colors.splice(0, 1));                               // ['red' ]
+//                                                                 // colors becomes['yellow', 'blue', 'orange' ]
+// console.log(colors.splice(0, 1, "black", "grey"));               // ['yellow']
+//                                                                 // colors becomes [ 'black', 'grey', 'blue', 'orange' ]
