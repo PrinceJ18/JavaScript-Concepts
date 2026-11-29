@@ -164,3 +164,14 @@
 //                                                                 // colors becomes['yellow', 'blue', 'orange' ]
 // console.log(colors.splice(0, 1, "black", "grey"));               // ['yellow']
 //                                                                 // colors becomes [ 'black', 'grey', 'blue', 'orange' ]
+
+//////////// Example of sort() /////////////////
+
+// // Useful for array having string/characters
+// let days = ["monday", "sunday", "wednesday", "tuesday"];
+// console.log(days.sort());                                             // ['monday', 'sunday', 'tuesday', 'wednesday' ]
+
+// // Not Useful for array having number
+// let squares = [25, 16, 4, 49, 36, 9]
+// console.log(squares.sort());                                         // [16, 25, 36, 4, 49, 9]
+
