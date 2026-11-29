@@ -132,9 +132,15 @@
 // console.log(primary.includes("green")); // Output: false
 
 
-///// Example of concat() ////////////////
+// ///// Example of concat() ////////////////
 
-let array1 = ["red", "yellow", "blue"];
-let array2 = ["orange", "green", "violet"];
+// let array1 = ["red", "yellow", "blue"];
+// let array2 = ["orange", "green", "violet"];
 
-console.log(array1.concat(array2));                // ['red', 'yellow', 'blue', 'orange', 'green', 'violet']
+// console.log(array1.concat(array2));                // ['red', 'yellow', 'blue', 'orange', 'green', 'violet']
+
+
+////////////// Example of reverse() /////////////////
+
+let arr = ["a", "b", "c", "d"];
+console.log(arr.reverse());            // [ 'd', 'c', 'b', 'a' ]
