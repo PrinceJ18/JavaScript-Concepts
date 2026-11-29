@@ -94,18 +94,34 @@
 // console.log(Arr[0][0]); // Output: N
 
 
-//// ARRAY METHODS
+// //// ARRAY METHODS
 
-Arr = [1, 2, 3, 4, 5]
+// Arr = [1, 2, 3, 4, 5]
 
-Arr.push("6");                             // add to end
-console.log(Arr); // [1, 2, 3, 4, 5, "6"]
+// Arr.push("6");                             // add to end
+// console.log(Arr); // [1, 2, 3, 4, 5, "6"]
 
-Arr.pop();                                       // delete from end & returns it
-console.log(Arr); // [1, 2, 3, 4, 5]
+// Arr.pop();                                       // delete from end & returns it
+// console.log(Arr); // [1, 2, 3, 4, 5]
 
-Arr.unshift("0")                           // add to start
-console.log(Arr); // ["0", 1, 2, 3, 4, 5]
+// Arr.unshift("0")                           // add to start
+// console.log(Arr); // ["0", 1, 2, 3, 4, 5]
 
-Arr.shift();                                     // delete from start & returns it
-console.log(Arr); // [1, 2, 3, 4, 5]
+// Arr.shift();                                     // delete from start & returns it
+// console.log(Arr); // [1, 2, 3, 4, 5]
+
+
+//// Example of indexOf
+
+let primary = ["red","yellow","blue"];
+console.log(primary.index0f("yellow"));                            // 1
+
+console.log(primary.index0f("Yellow"));                           // - 1
+
+console.log(primary.index0f("green"));                             // -1
+
+//// EXAMPLE of includes
+
+console.log(primary.includes("red"));                            // true
+
+console.log(primary. includes("green"));                      // false
