@@ -1,6 +1,9 @@
-let EmptyArr = [];                            // [] is output
+console.log(primary.index0f("Yellow"));                           // - 1
 
-// console.log(EmptyArr.length())               // output : 0
+// console.log(primary.index0f("green"));                             // -1
 
-// console.log(Arr[0])                // Output : Name
-// console.log(Arr[0][0])             // Output : N
+// //// EXAMPLE of includes
+
+// console.log(primary.includes("red"));                            // true
+
+// console.log(primary. includes("green"));                      // false

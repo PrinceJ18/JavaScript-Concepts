@@ -111,17 +111,22 @@
 // console.log(Arr); // [1, 2, 3, 4, 5]
 
 
-//// Example of indexOf
 
-let primary = ["red","yellow","blue"];
-console.log(primary.index0f("yellow"));                            // 1
+// Example of indexOf()
 
-console.log(primary.index0f("Yellow"));                           // - 1
+let primary = ["red", "yellow", "blue"];
 
-console.log(primary.index0f("green"));                             // -1
+// Finds the index of the given element
+let a = primary.indexOf("yellow");
+console.log(a); // Output: 1
 
-//// EXAMPLE of includes
+// Returns -1 if the element is not found
+console.log(primary.indexOf("Yellow")); // Output: -1
+console.log(primary.indexOf("green"));  // Output: -1
 
-console.log(primary.includes("red"));                            // true
 
-console.log(primary. includes("green"));                      // false
+// Example of includes()
+
+// Checks whether the element exists in the array
+console.log(primary.includes("red"));   // Output: true
+console.log(primary.includes("green")); // Output: false
