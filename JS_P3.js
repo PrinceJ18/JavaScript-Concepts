@@ -112,21 +112,29 @@
 
 
 
-// Example of indexOf()
+////// Example of indexOf() ////////////////
 
-let primary = ["red", "yellow", "blue"];
+// let primary = ["red", "yellow", "blue"];
 
-// Finds the index of the given element
-let a = primary.indexOf("yellow");
-console.log(a); // Output: 1
+// // Finds the index of the given element
+// let a = primary.indexOf("yellow");
+// console.log(a); // Output: 1
 
-// Returns -1 if the element is not found
-console.log(primary.indexOf("Yellow")); // Output: -1
-console.log(primary.indexOf("green"));  // Output: -1
+// // Returns -1 if the element is not found
+// console.log(primary.indexOf("Yellow")); // Output: -1
+// console.log(primary.indexOf("green"));  // Output: -1
 
 
-// Example of includes()
+// // Example of includes() ////////////////
 
-// Checks whether the element exists in the array
-console.log(primary.includes("red"));   // Output: true
-console.log(primary.includes("green")); // Output: false
+// // Checks whether the element exists in the array
+// console.log(primary.includes("red"));   // Output: true
+// console.log(primary.includes("green")); // Output: false
+
+
+///// Example of concat() ////////////////
+
+let array1 = ["red", "yellow", "blue"];
+let array2 = ["orange", "green", "violet"];
+
+console.log(array1.concat(array2));                // ['red', 'yellow', 'blue', 'orange', 'green', 'violet']
