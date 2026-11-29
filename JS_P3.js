@@ -140,7 +140,26 @@
 // console.log(array1.concat(array2));                // ['red', 'yellow', 'blue', 'orange', 'green', 'violet']
 
 
-////////////// Example of reverse() /////////////////
+// ////////////// Example of reverse() /////////////////
 
-let arr = ["a", "b", "c", "d"];
-console.log(arr.reverse());            // [ 'd', 'c', 'b', 'a' ]
+// let arr = ["a", "b", "c", "d"];
+// console.log(arr.reverse());            // [ 'd', 'c', 'b', 'a' ]
+
+///////////// Example of slice() //////////////////
+
+// let colors = ['red', 'yellow', 'blue', 'orange', 'pink', 'white' ];
+
+// console.log(colors.slice(2));                // ['blue', 'orange', 'pink', 'white' ]
+// console.log(colors.slice(2, 3));                         // ['blue']
+// console.log(colors.slice(-2));                           // ['pink', 'white' ]
+
+
+///////////// Example of splice() //////////////////
+
+let colors = ["red", "yellow", "blue", "orange", "pink", "white"];
+
+colors.splice(4);                                  // ['pink', 'white']
+                                                     // colors becomes ['red', 'yellow', 'blue', 'orange']
+colors.splice(0, 1);                                // ['red' ]
+                                                     // colors becomes['yellow', 'blue', 'orange' ]
+colors.splice(0, 1, "black", "grey");               // ['yellow']
