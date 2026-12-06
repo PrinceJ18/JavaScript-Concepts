@@ -25,7 +25,7 @@ console.log(post["tags"][1]);
 ///////// Example to Understand treating of Object Key as String in JS
 
 let obj = {
-    1 : 'a',                  // Never make Object Key as string
+    1 : 'a',                  // Never make double quotes in Object Key
     2 : "b",
     null: "c",
     undefined: "d",
