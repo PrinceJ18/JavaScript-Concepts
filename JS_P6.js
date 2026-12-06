@@ -29,3 +29,25 @@ function calSum(a, b) {
 
 calSum(1, 2);
 console.log(sum);
+
+//////// Block Scope Example /////////
+
+{
+    let a = 25;
+}
+
+// console.log(a);      // Will give error
+
+//////// Lexical Scope Example /////////
+
+function outerFunc() {
+    let x = 5;
+    let y = 6;
+    function innerFunc() { //function scope
+        let a = 10;
+        console.log(x);
+        console.log(y);
+    }
+    console.log(a);        // Will give error
+    innerFunc();
+}
