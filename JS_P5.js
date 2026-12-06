@@ -7,6 +7,17 @@ const post = {
     content : "travel",
     likes: 100,
     repost: 50,
-    tags: ["@friends"]
+    tags: ["@friends", "@group"]
 
 }
+
+/// To GET VALUES from Object Literal
+
+console.log(post.username);
+
+console.log(post["username"]);       // Js treats it as a key
+
+// Printing particular index 
+console.log(post.tags[1]);
+
+console.log(post["tags"][1]);
