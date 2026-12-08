@@ -42,29 +42,73 @@ console.log("hello2");
 /////// Arrow Function Example ////////
 
 const sum = (a, b) => {
-console. log(a + b);
+    console.log(a + b);
 }
 
-const cube =(n) => {
-return n * n * n;
+const cube = (n) => {
+    return n * n * n;
 }
 
-const pow = (a, b) =>{
-return a ** b;
+const pow = (a, b) => {
+    return a ** b;
 }
 
 
 ///// setTimeout Example /////////
 
-console. log("Hi there!");
+console.log("Hi there!");
 
-setTimeout(()=>{
-console. log ("Apna College");
-},4000);
+setTimeout(() => {
+    console.log("Apna College");
+}, 4000);
 
-console. log("Welcome to");
-console. log("Welcome to");
-console. log("Welcome to");
-console. log("Welcome to");
-console. log("Welcome to");
+console.log("Welcome to");
+console.log("Welcome to");
+console.log("Welcome to");
+console.log("Welcome to");
+console.log("Welcome to");
 
+/////// setInterval example /////
+
+let id = setInterval(() => {
+    console.log("Apna College");
+}, 2000);
+
+console.log(id);
+
+let id2 = setInterval(() => {
+    console.log("Hello World");
+}, 3000);
+
+console.log(id2);
+
+
+//// normal function and arrow function scope by example
+
+const student = {
+    name: "aman",
+    marks: 95,
+    prop: this, //global scope
+    getName: function () {
+        console.log(this);
+        return this.name;
+    },
+
+
+    getMarks: () => {
+        console.log(this); //parent's scope -> window
+        return this.marks;
+    },
+
+    getInfo1: function () {
+        setTimeout(() => {
+            console.log(this); //student
+        }, 2000)
+    },
+
+    getInfo2: function () {
+        setTimeout(function () {
+            console.log(this); //window
+        }, 2000};
+},
+};
