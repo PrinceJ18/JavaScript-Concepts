@@ -37,3 +37,34 @@ catch (err) {
 console.log("hello2");
 console.log("hello2");
 console.log("hello2");
+
+
+/////// Arrow Function Example ////////
+
+const sum = (a, b) => {
+console. log(a + b);
+}
+
+const cube =(n) => {
+return n * n * n;
+}
+
+const pow = (a, b) =>{
+return a ** b;
+}
+
+
+///// setTimeout Example /////////
+
+console. log("Hi there!");
+
+setTimeout(()=>{
+console. log ("Apna College");
+},4000);
+
+console. log("Welcome to");
+console. log("Welcome to");
+console. log("Welcome to");
+console. log("Welcome to");
+console. log("Welcome to");
+

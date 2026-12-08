@@ -1,3 +1,3 @@
-function getAvg() {
-//     console. log(this);
-//     };
+setTimeout(()=>{
+console. log ("Apna College");
+},4000);
