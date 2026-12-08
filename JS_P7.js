@@ -7,7 +7,7 @@ const student = {
     Avg() {
         console.log(this);
         let avg = (this.eng + this.math + this.phy) / 3;
-        console.log(`${this.name} got avg marks = ${avg}`)
+        console.log(`${this.name} got avg marks = ${avg}`);
     },
 };
 
@@ -39,7 +39,7 @@ console.log("hello2");
 console.log("hello2");
 
 
-/////// Arrow Function Example ////////
+////// Arrow Function Example ////////
 
 const sum = (a, b) => {
     console.log(a + b);
@@ -85,15 +85,15 @@ console.log(id2);
 
 //// normal function and arrow function scope by example
 
-const student = {
+const student2 = {
     name: "aman",
     marks: 95,
     prop: this, //global scope
+
     getName: function () {
         console.log(this);
         return this.name;
     },
-
 
     getMarks: () => {
         console.log(this); //parent's scope -> window
@@ -102,15 +102,13 @@ const student = {
 
     getInfo1: function () {
         setTimeout(() => {
-            console.log(this); //student
-        }, 2000)
+            console.log(this); //student2
+        }, 2000);
     },
 
     getInfo2: function () {
         setTimeout(function () {
             console.log(this); //window
-        }, 2000};
-},
+        }, 2000);
+    },
 };
-
-
