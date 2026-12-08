@@ -13,7 +13,27 @@ const student = {
 
 
 function getAvg() {
-    console. log(this);
-    };
+    console.log(this);
+};
 
 getAvg();
+
+
+//// Try & Catch Example ////////////
+
+console.log("hello");
+console.log("hello");
+let a = 5;
+try {
+    // Suspicious code
+    console.log(a);
+}
+catch (err) {
+    // If error, this executes
+    console.log("caught an error .. a is not defined");
+    console.log(err);
+}
+
+console.log("hello2");
+console.log("hello2");
+console.log("hello2");
