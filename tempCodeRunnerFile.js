@@ -1,1 +1,3 @@
-console.log(a);   
+function getAvg() {
+//     console. log(this);
+//     };
