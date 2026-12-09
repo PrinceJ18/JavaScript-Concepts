@@ -14,44 +14,54 @@
 // });
 
 
-///// Array Method - map() ////////
+// ///// Array Method - map() ////////
 
-let students = [{
+// let students = [{
 
-    name: "aman",
-    marks: 95,
-},
-{
-    name: "shradha",
-    marks: 94.4,
-},
-{
-    name: "rajat",
-    marks: 92,
-}
-];
+//     name: "aman",
+//     marks: 95,
+// },
+// {
+//     name: "shradha",
+//     marks: 94.4,
+// },
+// {
+//     name: "rajat",
+//     marks: 92,
+// }
+// ];
 
-let gpa = students.map((el) => {
-    return el.marks / 10
+// let gpa = students.map((el) => {
+//     return el.marks / 10
+// });
+
+// console.log(gpa);
+
+// ///// Array Method - filter() ////////
+
+// let nums = [2, 4, 1, 5, 6, 2, 7, 8, 9];
+
+// let even = nums.filter((num) => (num % 2 == 0))
+
+
+
+// //// Array Method - every() ///////////
+
+// [1, 2, 3, 4].every((el) => (el % 2 == 0));           // Output : false
+// [2, 4].every((el) => (el % 2 == 0));                 // Output : true
+
+// //// Array Method - some() ///////////
+
+// [1, 2, 3, 4].some((el) => (el % 2 == 0));           // Output : true
+
+// [1, 3].some((el) => (el % 2 == 0));                    // Output : false
+
+////// Array Method - Reduce() ///////
+
+let nums = [1, 2, 3, 4];
+let finalVal = nums.reduce((res, el) => {
+    console.log(res);
+    return res + el;
 });
+console.log(finalVal);
 
-console.log(gpa);
-
-///// Array Method - filter() ////////
-
-let nums = [2, 4, 1, 5, 6, 2, 7, 8, 9];
-
-let even = nums. filter( (num) => (num % 2 == 0) )
-
-
-
-//// Array Method - every() ///////////
-
-[1, 2, 3, 4].every( (el) => (el%2 == 0));           // Output : false
-[2, 4].every( (el) => (el%2 == 0));                 // Output : true
-
-//// Array Method - some() ///////////
-
-[1, 2, 3, 4].some( (el) => (el%2 == 0));           // Output : true
-
-[1,3].some( (el)=>(el%2 == 0));                    // Output : false
