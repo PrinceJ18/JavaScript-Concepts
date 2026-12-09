@@ -36,3 +36,16 @@ let gpa = students.map((el) => {
 });
 
 console.log(gpa);
+
+///// Array Method - filter() ////////
+
+let nums = [2, 4, 1, 5, 6, 2, 7, 8, 9];
+
+let even = nums. filter( (num) => (num % 2 == 0) )
+
+
+
+//// Array Method - every ///////////
+
+[1, 2, 3, 4].every( (el) => (el%2 == 0));           // Output : false
+[2, 4].every( (el) => (el%2 == 0));                 // Output : true
