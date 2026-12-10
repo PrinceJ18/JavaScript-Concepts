@@ -88,10 +88,20 @@
 
 ///// Example of spread function ////////
 
+// let arr = [1, 2, 3, 4, 5];
+
+// function arrayPrint(){
+// 	console.log(...arr);
+// };
+
+// arrayPrint();
+
+///////// Spread with array literal ///////
+
 let arr = [1, 2, 3, 4, 5];
 
-function arrayPrint(){
-	console.log(...arr);
-};
+let newArr = [ ... arr];
+console.log(newArr);                   // [1, 2, 3, 4, 5]
 
-arrayPrint();
+let chars = [ ... "hello"];
+console.log(chars);                    // ['h', 'e', 'l', 'l', 'o']
