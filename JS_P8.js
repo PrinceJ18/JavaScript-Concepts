@@ -65,16 +65,33 @@
 // });
 // console.log(finalVal);
 
+////// Example of Reduce - Finding maximum value /////////
 
+// let nums = [2, 3, 4, 5, 3, 4, 7, 8, 1, 2];
 
-let nums = [2, 3, 4, 5, 3, 4, 7, 8, 1, 2];
+// let result = nums.reduce((max, el) => {
+//     if (el > max) {
+//         return el;
+//     }
+//     else {
+//         return max;
+//     }});
 
-let result = nums.reduce((max, el) => {
-    if (el > max) {
-        return el;
-    }
-    else {
-        return max;
-    }});
+// console.log(result)    ;
 
-console.log(result)    ;
+///// Example of Default Parameter ////////
+// function sum(a, b = 3) {
+// 	return a + b;
+// };
+// console.log(sum(1, 3));                    //4
+// console.log(sum(1));                     //a = 1,b = undefined
+
+///// Example of spread function ////////
+
+let arr = [1, 2, 3, 4, 5];
+
+function arrayPrint(){
+	console.log(...arr);
+};
+
+arrayPrint();
