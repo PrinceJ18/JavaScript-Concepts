@@ -98,10 +98,28 @@
 
 ///////// Spread with array literal ///////
 
-let arr = [1, 2, 3, 4, 5];
+// let arr = [1, 2, 3, 4, 5];
 
-let newArr = [ ... arr];
-console.log(newArr);                   // [1, 2, 3, 4, 5]
+// let newArr = [ ... arr];
+// console.log(newArr);                   // [1, 2, 3, 4, 5]
 
-let chars = [ ... "hello"];
-console.log(chars);                    // ['h', 'e', 'l', 'l', 'o']
+// let chars = [ ... "hello"];
+// console.log(chars);                    // ['h', 'e', 'l', 'l', 'o']
+
+
+///// Spread with object literal ///////
+
+// EX 1 //
+const data = {
+	email: "ironman@gmail.com",
+	password: "abcd",
+};
+
+const dataCopy = { ...data, id: 123, country: "India" };
+console.log(dataCopy);
+
+// EX 2 // Default key is index when no key given
+let arr = [1, 2, 3, 4, 5];       //val
+let obj1 = { ...arr };          //obj -> key:val
+
+console.log(obj1);
