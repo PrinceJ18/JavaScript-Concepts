@@ -107,19 +107,31 @@
 // console.log(chars);                    // ['h', 'e', 'l', 'l', 'o']
 
 
-///// Spread with object literal ///////
+// ///// Spread with object literal ///////
 
-// EX 1 //
-const data = {
-	email: "ironman@gmail.com",
-	password: "abcd",
-};
+// // EX 1 //
+// const data = {
+// 	email: "ironman@gmail.com",
+// 	password: "abcd",
+// };
 
-const dataCopy = { ...data, id: 123, country: "India" };
-console.log(dataCopy);
+// const dataCopy = { ...data, id: 123, country: "India" };
+// console.log(dataCopy);
 
-// EX 2 // Default key is index when no key given
-let arr = [1, 2, 3, 4, 5];       //val
-let obj1 = { ...arr };          //obj -> key:val
+// // EX 2 // Default key is index when no key given
+// let arr = [1, 2, 3, 4, 5];       //val
+// let obj1 = { ...arr };          //obj -> key:val
 
-console.log(obj1);
+// console.log(obj1);
+
+
+/// Using Destructing and rest in an array ////
+
+let names = ["tony", "bruce", "peter", "steve", "abc", "xyz", "pyq"];
+// let winner = names [0];
+// let runnerup = names [1];
+// let secondRunnerup = names [2];
+
+let [winner, runnerup, ... others] = names;
+
+console.log(others);                       // [ 'peter', 'steve', 'abc', 'xyz', 'pyq' ]
