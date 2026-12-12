@@ -135,3 +135,16 @@ let names = ["tony", "bruce", "peter", "steve", "abc", "xyz", "pyq"];
 let [winner, runnerup, ... others] = names;
 
 console.log(others);                       // [ 'peter', 'steve', 'abc', 'xyz', 'pyq' ]
+
+/// Example of Destructing in Object //////
+
+const student = {
+    name: "karan",
+    age: 14,
+    class: 9,
+    subjects: ["hindi", "english", "math", "science"],
+    username: "karan@123",
+    password: "abcd"
+};
+
+let { username: user, password: secret, city: place = "Mumbai"}= student;
