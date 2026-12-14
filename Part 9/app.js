@@ -8,8 +8,18 @@
 
 ////// Query Selector Example
 
-console.dir(document.querySelector("h1"));
+// console.dir(document.querySelector("h1"));
 
-console.dir(document.querySelector("#description"));
+// console.dir(document.querySelector("#description"));
 
-console.dir(document.querySelector(".oldImg"));
+// console.dir(document.querySelector(".oldImg"));
+
+
+
+//////// Getter & Setter - Manipulating Attributes
+
+let img = document.querySelector('img');    
+console.log(img);                                        // <img src="assets/spidermanimg_png" id="mainImg">
+console.log(img.getAttribute('id'));                             // 'mainImg'
+console.log(img.setAttribute('id', 'spidermanImg'));             // undefined
+console.log(img.getAttribute('id'));                            // app.js:25 spidermanImg
