@@ -136,7 +136,7 @@ let [winner, runnerup, ... others] = names;
 
 console.log(others);                       // [ 'peter', 'steve', 'abc', 'xyz', 'pyq' ]
 
-/// Example of Destructing in Object //////
+////// Example of Destructing in Object //////
 
 const student = {
     name: "karan",
