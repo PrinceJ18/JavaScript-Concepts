@@ -16,10 +16,10 @@
 
 
 
-//////// Getter & Setter - Manipulating Attributes
+//////// Getter & Setter - Manipulating Attributes 
 
-let img = document.querySelector('img');    
-console.log(img);                                        // <img src="assets/spidermanimg_png" id="mainImg">
-console.log(img.getAttribute('id'));                             // 'mainImg'
-console.log(img.setAttribute('id', 'spidermanImg'));             // undefined
-console.log(img.getAttribute('id'));                            // app.js:25 spidermanImg
+// let img = document.querySelector('img');    
+// console.log(img);                                        // <img src="assets/spidermanimg_png" id="mainImg">
+// console.log(img.getAttribute('id'));                             // 'mainImg'
+// console.log(img.setAttribute('id', 'spidermanImg'));             // undefined
+// console.log(img.getAttribute('id'));                            // app.js:25 spidermanImg
