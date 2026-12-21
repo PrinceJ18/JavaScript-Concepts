@@ -25,7 +25,14 @@
 // console.log(img.getAttribute('id'));                            // app.js:25 spidermanImg
 
 
-let links = document.querySelectorAll(".box a");
-for(link of links){
-    link.style.color = "purple";
-}
+// let links = document.querySelectorAll(".box a");
+// for(link of links){
+//     link.style.color = "purple";
+// }
+
+
+///////// Example of Manipulating style using class list
+
+let heading = document.querySelector("h1");
+
+heading.classList.add("green");
