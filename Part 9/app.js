@@ -23,3 +23,9 @@
 // console.log(img.getAttribute('id'));                             // 'mainImg'
 // console.log(img.setAttribute('id', 'spidermanImg'));             // undefined
 // console.log(img.getAttribute('id'));                            // app.js:25 spidermanImg
+
+
+let links = document.querySelectorAll(".box a");
+for(link of links){
+    link.style.color = "purple";
+}
