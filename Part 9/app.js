@@ -33,6 +33,13 @@
 
 ///////// Example of Manipulating style using class list
 
-let heading = document.querySelector("h1");
+// let heading = document.querySelector("h1");
 
-heading.classList.add("green");
+// heading.classList.add("green");
+
+
+////// Example of Navigation
+
+let ulist = document.querySelector("ul");
+
+console.log(ulist.parentElement());
