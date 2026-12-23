@@ -1,4 +1,21 @@
-body{
+/* ////// CSS of Event Bubbling and stopPropogation */
+
+div{
+  background-color: brown;
+  height: 100px;
+  width: 100px;
+}
+
+ul{
+  background-color: blue;
+}
+
+li{
+  background-color: greenyellow;
+}
+/* ///// Old Example CSS */
+
+/* body{
   text-align: center;
   
 }
@@ -8,7 +25,7 @@ div{
   width: 500px;
   border: 1px solid black;
   margin: auto;
-}
+} */
 
 /* body {
   font-family: Arial;
