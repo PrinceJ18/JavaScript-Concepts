@@ -47,20 +47,43 @@
 
 /////// Example of this - event listener
 
-let btn = document.querySelector("button");
-let p = document.querySelector("p");
-let h1 = document.querySelector("h1");
-let h3 = document.querySelector("h3");
+// let btn = document.querySelector("button");
+// let p = document.querySelector("p");
+// let h1 = document.querySelector("h1");
+// let h3 = document.querySelector("h3");
 
-function changeColor() {
-    console.dir(this.innerText);
-    this.style.backgroundColor = "blue";
-};
+// function changeColor() {
+//     console.dir(this.innerText);
+//     this.style.backgroundColor = "blue";
+// };
 
-btn.addEventListener("click", changeColor);
+// btn.addEventListener("click", changeColor);
 
-p.adEventListener("click", changeColor);
+// p.adEventListener("click", changeColor);
 
-h1.addEventListener("click", changeColor);
+// h1.addEventListener("click", changeColor);
 
-h3.addEventListener("click", changeColor);
+// h3.addEventListener("click", changeColor);
+
+
+/////// Example of keyboard events, code and key
+
+// Example for Keyboard Events showing code and key
+
+let inp = document.querySelector("input");
+
+inp.addEventListener("keydown", function (event) {
+    console.log("code = ", event.code); //ArrowUp(U), ArrowDown(D), ArrowLeft(L), ArrowRight(R)
+    if (event.code == "KeyU") {
+        console.log("character moves up");
+    }
+    else if (event.code == "KeyD") {
+        console.log("character moves down");
+    }
+    else if (event.code == "KeyL") {
+        console.log("character moves left");
+    }
+    else if (event.code == "KeyR") {
+        console.log("character moves right");
+    }
+});
