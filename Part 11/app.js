@@ -34,4 +34,14 @@ function savetoDb(data) {
     }
     });
 }
-savetoDb("Learning Promise");
+
+// .then() and .catch() method example 
+
+savetoDb("Learning Promise")
+    .then(() => {
+        console.log("promise was resolved");
+    })
+    .catch(()=>{
+        console. log("promise was rejected");
+    });
+
