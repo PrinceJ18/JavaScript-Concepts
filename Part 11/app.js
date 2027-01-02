@@ -84,15 +84,37 @@
 
 /// Async Function 
 
-async function greet() {
-    // throw "404 page not found";
-    return "hello!";
+// async function greet() {
+//     // throw "404 page not found";
+//     return "hello!";
+// }
+
+// greet ()
+// .then((result) => {
+//     console. log("promise was resolved with result:", result);
+// })
+// .catch((err) => {
+//     console. log("promise was rejected with err : ", err);
+// });
+
+
+//// Await Keyword Example
+
+h1 = document.querySelector("h1");
+
+function changeColor(color, delay) {
+    return new Promise((resolve, reject) => {
+    setTimeout(()=> {
+    h1.style.color = color;
+    console. log(`color changed to ${color}!`);
+    resolve("color changed!");
+    }, delay);
+});
 }
 
-greet ()
-.then((result) => {
-    console. log("promise was resolved with result:", result);
-})
-.catch((err) => {
-    console. log("promise was rejected with err : ", err);
-});
+async function demo() {
+    await changeColor("red", 1000);
+    await changeColor("orange", 1000);
+    await changeColor("green", 1000);
+    changeColor("blue", 1000);
+}
