@@ -59,3 +59,25 @@ console.log("promise2 resolved");
 .catch(()=> {
 console. log("some promise rejected")
 });
+
+/// Improved Version : Using result & error as argument
+
+savetoDb("apna college")
+    .then((result) =>{
+        console.log("data1 saved");
+        console. log("result of promise: ", result);
+        return savetoDb("helloworld");
+    })
+    .then((result) => {
+        console.log("data2 saved");
+        console. log("result of promise: ", result);
+        return savetoDb("shradha");
+    })
+    .then((result) => {
+        console. log("data3 saved");
+        console. log("result of promise: ", result);
+    })
+    .catch((error) => {
+        console. log("promise was rejected");
+        console. log("error of promise: ", error);
+    })
